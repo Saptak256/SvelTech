@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Shim for process.env to prevent crashes if env vars are missing
+      window.process = {
+        env: {
+          NODE_ENV: 'development',
+          FIREBASE_API_KEY: '',
+          FIREBASE_AUTH_DOMAIN: '',
+          FIREBASE_PROJECT_ID: '',
+          CLOUDINARY_CLOUD_NAME: '',
+          CLOUDINARY_UPLOAD_PRESET: '',
+          API_KEY: '' 
+        }
+      };
+    </script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      /* Hide scrollbar for chrome/safari/opera */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+      }
+      
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    </style>
+  <!-- Removed importmap so the local node_modules (React, react-dom, etc.) are used by Vite. -->
+</head>
+  <body class="bg-gray-50 text-gray-900 antialiased">
+    <div id="root"></div>
+    <!-- Vite will load this module and mount the React app into #root -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

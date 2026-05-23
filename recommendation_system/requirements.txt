@@ -1,0 +1,32 @@
+# Core dependencies
+python-dotenv
+numpy
+pandas
+pillow
+requests
+scikit-learn
+
+# Database
+supabase
+
+# AI/ML
+google-generativeai
+
+# API Framework
+fastapi
+uvicorn[standard]
+pydantic
+
+# Google Cloud Services (for enhanced shopping)
+google-api-python-client>=2.0.0
+pytrends>=4.9.0
+google-cloud-aiplatform>=1.25.0
+google-auth>=2.15.0
+
+# Async support
+aiohttp
+httpx
+
+# Optional: Jupyter for development
+jupyter
+ipykernel

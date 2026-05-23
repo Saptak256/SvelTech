@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Fashion",
+  "description": "AI-powered fashion stylist and virtual wardrobe manager.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
